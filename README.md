@@ -68,11 +68,11 @@ The minimum viable Pi cluster rack. Every slot is filled; no room for extras. Pe
 
 | Component | Unit | Qty | Unit Price | Total | Link |
 |---|---|---|---|---|---|
-| DeskPi RackMate T0 — 4U open-frame 10" rack | rack | 1 | $89.99 | $89.99 | [Amazon](https://www.amazon.com/dp/B0DPGZPTPP) |
-| YuanLey YS2083GS-P — 8-port 1G PoE+ switch (1U, rack ears incl.) | switch | 1 | $59.98 | $59.98 | [Amazon](https://amzn.to/41Y3qKv) |
-| GeeekPi SBC Shelf 1U — holds 2× Raspberry Pi 4/5 | shelf | 2 | $17.99 | $35.98 | [Amazon](https://www.amazon.com/dp/B0D9NGC4DH) |
-| Tupavco TP1713 — 4-outlet 1U mini rack PDU | PDU | 1 | $45.00 | $45.00 | [Amazon](https://www.amazon.com/dp/B0BCTBFPNM) |
-| Cable Matters Cat6 patch cables 1 ft — 10-pack | cables | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B00K2E4X2U) |
+| DeskPi RackMate T0 — 4U open-frame 10" rack | rack | 1 | $89.99 | $89.99 | [Amazon](https://www.amazon.com/dp/B0DPGZPTPP?tag=sigma1337-20) |
+| YuanLey YS2083GS-P — 8-port 1G PoE+ switch (1U, rack ears incl.) | switch | 1 | $59.98 | $59.98 | [Amazon](https://www.amazon.com/s?k=YuanLey+YS2083GS-P&tag=sigma1337-20) |
+| GeeekPi SBC Shelf 1U — holds 2× Raspberry Pi 4/5 | shelf | 2 | $17.99 | $35.98 | [Amazon](https://www.amazon.com/dp/B0D9NGC4DH?tag=sigma1337-20) |
+| Tupavco TP1713 — 4-outlet 1U mini rack PDU | PDU | 1 | $45.00 | $45.00 | [Amazon](https://www.amazon.com/dp/B0BCTBFPNM?tag=sigma1337-20) |
+| Cable Matters Cat6 patch cables 1 ft — 10-pack | cables | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B00K2E4X2U?tag=sigma1337-20) |
 | | | | **Total** | **$241.94** | |
 
 ### Rack Layout (4U)
@@ -104,13 +104,13 @@ Adds a patch panel for clean cable runs and a UPS for brownout protection, while
 
 | Component | Unit | Qty | Unit Price | Total | Link |
 |---|---|---|---|---|---|
-| DeskPi RackMate T0 — 4U open-frame 10" rack | rack | 1 | $89.99 | $89.99 | [Amazon](https://www.amazon.com/dp/B0DPGZPTPP) |
-| YuanLey YS2083GS-P — 8-port 1G PoE+ switch | switch | 1 | $59.98 | $59.98 | [Amazon](https://amzn.to/41Y3qKv) |
-| GeeekPi SBC Shelf 1U — 2× Pi slots | shelf | 2 | $17.99 | $35.98 | [Amazon](https://www.amazon.com/dp/B0D9NGC4DH) |
-| Tupavco TP1713 — 4-outlet 1U PDU | PDU | 1 | $45.00 | $45.00 | [Amazon](https://www.amazon.com/dp/B0BCTBFPNM) |
-| GeeekPi Cat6 12-port Patch Panel — 0.5U | panel | 1 | $22.99 | $22.99 | [Amazon](https://www.amazon.com/dp/B0D5XPNHHF) |
-| Tripp Lite BC600R — 600VA/300W UPS (base mount) | UPS | 1 | $97.00 | $97.00 | [Amazon](https://www.amazon.com/dp/B0CPN6QSBF) |
-| Cable Matters Cat6 patch cables 1 ft — 10-pack | cables | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B00K2E4X2U) |
+| DeskPi RackMate T0 — 4U open-frame 10" rack | rack | 1 | $89.99 | $89.99 | [Amazon](https://www.amazon.com/dp/B0DPGZPTPP?tag=sigma1337-20) |
+| YuanLey YS2083GS-P — 8-port 1G PoE+ switch | switch | 1 | $59.98 | $59.98 | [Amazon](https://www.amazon.com/s?k=YuanLey+YS2083GS-P&tag=sigma1337-20) |
+| GeeekPi SBC Shelf 1U — 2× Pi slots | shelf | 2 | $17.99 | $35.98 | [Amazon](https://www.amazon.com/dp/B0D9NGC4DH?tag=sigma1337-20) |
+| Tupavco TP1713 — 4-outlet 1U PDU | PDU | 1 | $45.00 | $45.00 | [Amazon](https://www.amazon.com/dp/B0BCTBFPNM?tag=sigma1337-20) |
+| GeeekPi Cat6 12-port Patch Panel — 0.5U | panel | 1 | $22.99 | $22.99 | [Amazon](https://www.amazon.com/dp/B0D5XPNHHF?tag=sigma1337-20) |
+| Tripp Lite BC600R — 600VA/300W UPS (base mount) | UPS | 1 | $97.00 | $97.00 | [Amazon](https://www.amazon.com/dp/B0CPN6QSBF?tag=sigma1337-20) |
+| Cable Matters Cat6 patch cables 1 ft — 10-pack | cables | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B00K2E4X2U?tag=sigma1337-20) |
 | | | | **Total** | **$361.93** | |
 
 ### Rack Layout (4U)
@@ -130,7 +130,7 @@ Adds a patch panel for clean cable runs and a UPS for brownout protection, while
 
 - Patch panel is 0.5U — it shares a slot with the 0.5U gap above the switch; a tight but clean fit
 - UPS sits in the T0's built-in base tray ([confirmed fit by community](https://github.com/geerlingguy/mini-rack/issues/1#issuecomment-2599063696))
-- **38 under the $400 ceiling** — add a [GeeekPi vented blank panel](https://www.amazon.com/dp/B0DJZZYB78) ($11.99) for airflow and still clear $400
+- **38 under the $400 ceiling** — add a [GeeekPi vented blank panel](https://www.amazon.com/dp/B0DJZZYB78?tag=sigma1337-20) ($11.99) for airflow and still clear $400
 - Upgrade to Build 3 later by buying a T1 8U and sliding your components in
 
 ---
@@ -143,13 +143,13 @@ Bumps to a T1 8U rack and a 2.5G PoE+ switch. The extra rack space gives 3.5U of
 
 | Component | Unit | Qty | Unit Price | Total | Link |
 |---|---|---|---|---|---|
-| DeskPi RackMate T1 — 8U open-frame 10" rack | rack | 1 | $119.99 | $119.99 | [Amazon](https://www.amazon.com/dp/B0CSCWVTQ7) |
-| YuanLey 10-port 2.5G PoE+ switch (1U, rack ears incl.) | switch | 1 | $99.99 | $99.99 | [Amazon](https://www.amazon.com/dp/B0F5WDY9MT) |
-| GeeekPi SBC Shelf 1U — 2× Pi slots | shelf | 2 | $17.99 | $35.98 | [Amazon](https://www.amazon.com/dp/B0D9NGC4DH) |
-| Tupavco TP1713 — 4-outlet 1U PDU | PDU | 1 | $45.00 | $45.00 | [Amazon](https://www.amazon.com/dp/B0BCTBFPNM) |
-| GeeekPi Cat6 12-port Patch Panel — 0.5U | panel | 1 | $22.99 | $22.99 | [Amazon](https://www.amazon.com/dp/B0D5XPNHHF) |
-| Tripp Lite BC600R — 600VA/300W UPS | UPS | 1 | $97.00 | $97.00 | [Amazon](https://www.amazon.com/dp/B0CPN6QSBF) |
-| Cable Matters Cat6 patch cables 1 ft — 10-pack | cables | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B00K2E4X2U) |
+| DeskPi RackMate T1 — 8U open-frame 10" rack | rack | 1 | $119.99 | $119.99 | [Amazon](https://www.amazon.com/dp/B0CSCWVTQ7?tag=sigma1337-20) |
+| YuanLey 10-port 2.5G PoE+ switch (1U, rack ears incl.) | switch | 1 | $99.99 | $99.99 | [Amazon](https://www.amazon.com/dp/B0F5WDY9MT?tag=sigma1337-20) |
+| GeeekPi SBC Shelf 1U — 2× Pi slots | shelf | 2 | $17.99 | $35.98 | [Amazon](https://www.amazon.com/dp/B0D9NGC4DH?tag=sigma1337-20) |
+| Tupavco TP1713 — 4-outlet 1U PDU | PDU | 1 | $45.00 | $45.00 | [Amazon](https://www.amazon.com/dp/B0BCTBFPNM?tag=sigma1337-20) |
+| GeeekPi Cat6 12-port Patch Panel — 0.5U | panel | 1 | $22.99 | $22.99 | [Amazon](https://www.amazon.com/dp/B0D5XPNHHF?tag=sigma1337-20) |
+| Tripp Lite BC600R — 600VA/300W UPS | UPS | 1 | $97.00 | $97.00 | [Amazon](https://www.amazon.com/dp/B0CPN6QSBF?tag=sigma1337-20) |
+| Cable Matters Cat6 patch cables 1 ft — 10-pack | cables | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B00K2E4X2U?tag=sigma1337-20) |
 | | | | **Total** | **$431.94** | |
 
 ### Rack Layout (8U — 4.5U used, 3.5U free)
@@ -172,13 +172,13 @@ Bumps to a T1 8U rack and a 2.5G PoE+ switch. The extra rack space gives 3.5U of
 
 Add three more GeeekPi SBC Shelf 1U units ($17.99 × 3 = $53.97) to fill the 3 open slots and hold Pi nodes 5–10. Total with expansion: **$485.91**.
 
-Alternatively, replace the 2× 1U shelves with 2× [GeeekPi 2U NVMe Mount](https://www.amazon.com/dp/B0DM9978LY) ($99.99 each) for Pi 5 nodes with M.2 NVMe drives (persistent storage, etcd). That swap adds $163.99, bringing the build to **$595.93** — still under $600.
+Alternatively, replace the 2× 1U shelves with 2× [GeeekPi 2U NVMe Mount](https://www.amazon.com/dp/B0DM9978LY?tag=sigma1337-20) ($99.99 each) for Pi 5 nodes with M.2 NVMe drives (persistent storage, etcd). That swap adds $163.99, bringing the build to **$595.93** — still under $600.
 
 ### Notes
 
 - 2.5G switch future-proofs Pi 5 bandwidth; Pi 5 has a real Gigabit port that will saturate 1G on large file transfers
 - The T1's 8U gives room to run a dedicated control-plane node separate from worker nodes (K3s best practice)
-- 3.5U of headroom also accommodates a [GeeekPi DC PDU Lite](https://www.amazon.com/dp/B0DJZZYB78) for 12V device power without eating into AC outlet count
+- 3.5U of headroom also accommodates a [GeeekPi DC PDU Lite](https://www.amazon.com/dp/B0DJZZYB78?tag=sigma1337-20) for 12V device power without eating into AC outlet count
 
 ---
 
@@ -190,14 +190,14 @@ Swaps in a MikroTik CRS112-8P-4S-IN: a fully managed switch with per-port VLAN i
 
 | Component | Unit | Qty | Unit Price | Total | Link |
 |---|---|---|---|---|---|
-| DeskPi RackMate T1 — 8U open-frame 10" rack | rack | 1 | $119.99 | $119.99 | [Amazon](https://www.amazon.com/dp/B0CSCWVTQ7) |
-| MikroTik CRS112-8P-4S-IN — managed 8× 1G PoE+ / 4× SFP | switch | 1 | $209.00 | $209.00 | [Amazon](https://amzn.to/4fivRpi) |
-| MikroTik RMK-2/10 rack mount kit (required for 10" rack) | accessory | 1 | $9.00 | $9.00 | [Amazon](https://amzn.to/3Pmm5rT) |
-| GeeekPi SBC Shelf 1U — 2× Pi slots | shelf | 2 | $17.99 | $35.98 | [Amazon](https://www.amazon.com/dp/B0D9NGC4DH) |
-| Tupavco TP1713 — 4-outlet 1U PDU | PDU | 1 | $45.00 | $45.00 | [Amazon](https://www.amazon.com/dp/B0BCTBFPNM) |
-| GeeekPi Cat6 12-port Patch Panel — 0.5U | panel | 1 | $22.99 | $22.99 | [Amazon](https://www.amazon.com/dp/B0D5XPNHHF) |
-| Tripp Lite BC600R — 600VA/300W UPS | UPS | 1 | $97.00 | $97.00 | [Amazon](https://www.amazon.com/dp/B0CPN6QSBF) |
-| Cable Matters Cat6 patch cables 1 ft — 10-pack | cables | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B00K2E4X2U) |
+| DeskPi RackMate T1 — 8U open-frame 10" rack | rack | 1 | $119.99 | $119.99 | [Amazon](https://www.amazon.com/dp/B0CSCWVTQ7?tag=sigma1337-20) |
+| MikroTik CRS112-8P-4S-IN — managed 8× 1G PoE+ / 4× SFP | switch | 1 | $209.00 | $209.00 | [Amazon](https://www.amazon.com/s?k=MikroTik+CRS112-8P-4S-IN&tag=sigma1337-20) |
+| MikroTik RMK-2/10 rack mount kit (required for 10" rack) | accessory | 1 | $9.00 | $9.00 | [Amazon](https://www.amazon.com/s?k=MikroTik+RMK-2%2F10&tag=sigma1337-20) |
+| GeeekPi SBC Shelf 1U — 2× Pi slots | shelf | 2 | $17.99 | $35.98 | [Amazon](https://www.amazon.com/dp/B0D9NGC4DH?tag=sigma1337-20) |
+| Tupavco TP1713 — 4-outlet 1U PDU | PDU | 1 | $45.00 | $45.00 | [Amazon](https://www.amazon.com/dp/B0BCTBFPNM?tag=sigma1337-20) |
+| GeeekPi Cat6 12-port Patch Panel — 0.5U | panel | 1 | $22.99 | $22.99 | [Amazon](https://www.amazon.com/dp/B0D5XPNHHF?tag=sigma1337-20) |
+| Tripp Lite BC600R — 600VA/300W UPS | UPS | 1 | $97.00 | $97.00 | [Amazon](https://www.amazon.com/dp/B0CPN6QSBF?tag=sigma1337-20) |
+| Cable Matters Cat6 patch cables 1 ft — 10-pack | cables | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B00K2E4X2U?tag=sigma1337-20) |
 | | | | **Total** | **$549.95** | |
 
 ### Rack Layout (8U — 4.5U used, 3.5U free)
@@ -336,4 +336,4 @@ The solver consistently chose the smallest rack and cheapest PoE switch that sat
 
 MIT — see [LICENSE](LICENSE).
 
-> Prices are point-in-time estimates (May 2026). Verify current pricing before purchasing. No affiliate links are used in this repository.
+> As an Amazon Associate I earn from qualifying purchases. Prices are point-in-time estimates (May 2026) — verify before purchasing.
