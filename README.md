@@ -1,5 +1,7 @@
 # Pi Mini Rack — 10" Raspberry Pi Cluster Build Guides
 
+[![Tip my tokens](https://tokentip.to/badge/copyleftdev.svg?logo=1)](https://tokentip.to/@copyleftdev)
+
 > Cost-optimized 10-inch mini rack builds for Raspberry Pi clusters, K3s homelabs, and PoE-powered SBC nodes. Four verified bills-of-materials from **$242 to $541**, priced with a mixed-integer linear program.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
